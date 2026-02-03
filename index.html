@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atlas Crypto | Market Intelligence Platform</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <div class="logo">Atlas Crypto</div>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#markets">Markets</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#security">Security</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <button class="primary-button">Get Started</button>
+      </nav>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Production-grade crypto intelligence</p>
+          <h1>Track the crypto market with real-time clarity.</h1>
+          <p class="hero-subtitle">
+            Atlas Crypto combines curated market data, live alerts, and AI summaries to give your
+            team the fastest path from signal to decision.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button">Launch dashboard</button>
+            <button class="secondary-button">View API docs</button>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <span class="metric-value">2.4M</span>
+              <span class="metric-label">requests / day</span>
+            </div>
+            <div>
+              <span class="metric-value">140+</span>
+              <span class="metric-label">exchanges indexed</span>
+            </div>
+            <div>
+              <span class="metric-value">99.98%</span>
+              <span class="metric-label">uptime SLA</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Top movers</h3>
+          <ul>
+            <li>
+              <span>Bitcoin</span>
+              <span class="chip positive">+4.8%</span>
+            </li>
+            <li>
+              <span>Ethereum</span>
+              <span class="chip positive">+2.1%</span>
+            </li>
+            <li>
+              <span>Solana</span>
+              <span class="chip negative">-1.6%</span>
+            </li>
+            <li>
+              <span>Chainlink</span>
+              <span class="chip positive">+5.2%</span>
+            </li>
+          </ul>
+          <button class="ghost-button">View full market</button>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="features" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Platform features</p>
+          <h2>Everything your desk needs to stay ahead.</h2>
+          <p>
+            Built for traders, analysts, and product teams who need fast, normalized data across
+            exchanges, on-chain signals, and news.
+          </p>
+        </div>
+        <div class="grid features-grid">
+          <article class="card">
+            <h3>Unified market feed</h3>
+            <p>Normalized prices, volumes, and depth from CoinGecko, Binance, and partners.</p>
+          </article>
+          <article class="card">
+            <h3>Alerting + watchlists</h3>
+            <p>Real-time alerts for price spikes, volatility bands, and custom on-chain triggers.</p>
+          </article>
+          <article class="card">
+            <h3>AI news briefings</h3>
+            <p>Daily summaries with sentiment scores and regulatory flags for each asset.</p>
+          </article>
+          <article class="card">
+            <h3>Enterprise ready</h3>
+            <p>SSO, audit logs, and multi-region deployments for global crypto teams.</p>
+          </article>
+          <article class="card">
+            <h3>Portfolio intelligence</h3>
+            <p>Track holdings, exposure, and performance with live PnL and tax-ready exports.</p>
+          </article>
+          <article class="card">
+            <h3>Liquidity heatmaps</h3>
+            <p>Visualize exchange liquidity and slippage impact across major pairs.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="markets" class="section alt">
+        <div class="section-heading">
+          <p class="eyebrow">Live market snapshots</p>
+          <h2>Focus on the coins that move your portfolio.</h2>
+        </div>
+        <div class="grid markets-grid">
+          <article class="market-card">
+            <div>
+              <h3>BTC / USD</h3>
+              <p>24h Volatility: 2.3%</p>
+            </div>
+            <div class="market-stats">
+              <span class="metric-value">$63,480</span>
+              <span class="chip positive">+4.8%</span>
+            </div>
+          </article>
+          <article class="market-card">
+            <div>
+              <h3>ETH / USD</h3>
+              <p>24h Volatility: 1.9%</p>
+            </div>
+            <div class="market-stats">
+              <span class="metric-value">$3,290</span>
+              <span class="chip positive">+2.1%</span>
+            </div>
+          </article>
+          <article class="market-card">
+            <div>
+              <h3>SOL / USD</h3>
+              <p>24h Volatility: 3.2%</p>
+            </div>
+            <div class="market-stats">
+              <span class="metric-value">$148</span>
+              <span class="chip negative">-1.6%</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="architecture" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Architecture blueprint</p>
+          <h2>Next.js + NestJS for scalable crypto data delivery.</h2>
+        </div>
+        <div class="grid architecture-grid">
+          <article class="card">
+            <h3>Next.js frontend</h3>
+            <ul>
+              <li>SSR / SSG pages for SEO-first coin coverage.</li>
+              <li>Server Components to hydrate market data.</li>
+              <li>Client Components for charts and interactivity.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>NestJS API layer</h3>
+            <ul>
+              <li>API gateway with caching + rate limiting.</li>
+              <li>Normalized responses across providers.</li>
+              <li>Background cron jobs for aggregation.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Data sources</h3>
+            <ul>
+              <li>CoinGecko + Binance for market depth.</li>
+              <li>News APIs for coverage and headlines.</li>
+              <li>Optional chain indexers for on-chain stats.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Observability</h3>
+            <ul>
+              <li>Trace API latency across providers.</li>
+              <li>Alert on provider errors and stale feeds.</li>
+              <li>Measure cache hit rates in real time.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="pricing" class="section alt">
+        <div class="section-heading">
+          <p class="eyebrow">Pricing</p>
+          <h2>Plans built for every crypto team.</h2>
+          <p>Scale from pilot desks to enterprise coverage with predictable usage tiers.</p>
+        </div>
+        <div class="grid pricing-grid">
+          <article class="pricing-card">
+            <h3>Starter</h3>
+            <p class="price">$299<span>/mo</span></p>
+            <ul>
+              <li>250k API calls / month</li>
+              <li>Realtime alerting</li>
+              <li>Email support</li>
+            </ul>
+            <button class="secondary-button">Start trial</button>
+          </article>
+          <article class="pricing-card featured">
+            <div class="chip positive">Most popular</div>
+            <h3>Growth</h3>
+            <p class="price">$899<span>/mo</span></p>
+            <ul>
+              <li>2M API calls / month</li>
+              <li>AI news summaries</li>
+              <li>Slack + email support</li>
+            </ul>
+            <button class="primary-button">Choose Growth</button>
+          </article>
+          <article class="pricing-card">
+            <h3>Enterprise</h3>
+            <p class="price">Custom</p>
+            <ul>
+              <li>Unlimited requests</li>
+              <li>Dedicated infrastructure</li>
+              <li>24/7 premium support</li>
+            </ul>
+            <button class="secondary-button">Contact sales</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trusted by crypto teams worldwide.</h2>
+        </div>
+        <div class="grid testimonials-grid">
+          <article class="quote-card">
+            <p>“Atlas Crypto reduced our market data costs by 38% while improving freshness.”</p>
+            <span>— Head of Trading, Meridian Capital</span>
+          </article>
+          <article class="quote-card">
+            <p>“We shipped new analytics products in weeks because the API is predictable.”</p>
+            <span>— Product Lead, Nova Exchange</span>
+          </article>
+          <article class="quote-card">
+            <p>“The alerts and AI briefings keep our team aligned before the open.”</p>
+            <span>— Research Director, Quantum Labs</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="security" class="section alt">
+        <div class="section-heading">
+          <p class="eyebrow">Security &amp; scale</p>
+          <h2>Built to handle institutional traffic.</h2>
+        </div>
+        <div class="grid security-grid">
+          <article class="card">
+            <h3>Rate limiting</h3>
+            <p>Token bucket controls, IP throttling, and automatic burst management.</p>
+          </article>
+          <article class="card">
+            <h3>Cache strategy</h3>
+            <p>Redis caching with hot path TTLs and origin failover for data resilience.</p>
+          </article>
+          <article class="card">
+            <h3>Compliance ready</h3>
+            <p>API key rotation, audit logs, and region-based data residency controls.</p>
+          </article>
+        </div>
+        <div class="cta">
+          <div>
+            <h3>Launch your crypto data stack in days.</h3>
+            <p>Get a personalized architecture session and rollout plan.</p>
+          </div>
+          <button class="primary-button">Book a demo</button>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Answers for teams evaluating Atlas Crypto.</h2>
+        </div>
+        <div class="grid faq-grid">
+          <article class="card">
+            <h3>How often is data refreshed?</h3>
+            <p>Critical pairs refresh every 5 seconds with cascading cache updates.</p>
+          </article>
+          <article class="card">
+            <h3>Can we bring our own data sources?</h3>
+            <p>Yes. We support custom connectors and private market feeds.</p>
+          </article>
+          <article class="card">
+            <h3>Is there an on-prem option?</h3>
+            <p>Enterprise customers can deploy in their own VPC or data center.</p>
+          </article>
+        </div>
+        <div class="contact-card">
+          <div>
+            <h3>Need a custom rollout?</h3>
+            <p>Talk with an architect to design a bespoke deployment plan.</p>
+          </div>
+          <form class="contact-form">
+            <input type="text" name="name" placeholder="Full name" />
+            <input type="email" name="email" placeholder="Work email" />
+            <button class="primary-button" type="submit">Request access</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h3>Atlas Crypto</h3>
+        <p>Market intelligence for Web3 teams.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#markets">Markets</a>
+          <a href="#architecture">Architecture</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <a href="#">Docs</a>
+          <a href="#">Status</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+      <p class="footer-note">© 2024 Atlas Crypto. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
